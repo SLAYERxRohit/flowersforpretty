@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Beautiful Vesta ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Dancing+Script:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="heart-loader"></div>
+  <p>Preparing Something Special For You, Vesta ❤️</p>
+</div>
+
+<canvas id="bgCanvas"></canvas>
+<div id="petalLayer"></div>
+
+<!-- HERO -->
+<section id="hero">
+  <h1 class="hero-title" id="heroTitle"><span class="word">To</span> <span class="word">Beautiful</span> <span class="word">Vesta</span> <span class="word">❤️</span></h1>
+  <p class="hero-sub">
+This little website is for you, Vesta.
+
+A reminder of how proud I am of you and how special today was.
+
+Today was one of my favorite days with you, and I wanted to make something special to remind you how amazing you are.</p>
+  <div class="scroll-indicator"><span>scroll</span><span class="line"></span></div>
+</section>
+
+<section id="stats">
+  <div class="stat-pill glass tilt"><span class="num">30/37</span><span class="lbl">Exam Score</span></div>
+  <div class="stat-pill glass tilt"><span class="num">2</span><span class="lbl">Games Played</span></div>
+  <div class="stat-pill glass tilt"><span class="num">∞</span><span class="lbl">Conversations</span></div>
+  <div class="stat-pill glass tilt"><span class="num">1</span><span class="lbl">Plate of Dumplings Missed</span></div>
+</section>
+
+<!-- ACHIEVEMENT -->
+<section id="achievement">
+  <div class="sec-card glass tilt" id="achCard">
+    <div class="badge">👑</div>
+    <div class="eyebrow">Russian Exam Queen</div>
+    <h2 class="sec-title">30 / 37</h2>
+    <p class="sec-text">Vesta,
+
+You thought you'd score around 15 or 16...
+
+But you absolutely destroyed it and scored 30 out of 37!
+
+That's honestly insane.
+
+I'm seriously so proud of you.
+
+That score shows how smart, hardworking, and talented you are.
+
+You always surprise yourself, Vesta, but I never doubt you for a second. ❤️</p>
+  </div>
+</section>
+
+<!-- GAMING -->
+<section id="gaming">
+  <div class="eyebrow">Together, Always</div>
+  <h2 class="sec-title">Our Fun Adventures Together 🎮</h2>
+  <div class="cards-row">
+    <div class="game-card glass tilt">
+      <h3>🐾 WildCraft</h3>
+      <p>We spent so much time hunting together in WildCraft.
+
+Okay...
+
+Maybe I'm a little noob 😭 while you're basically a pro.
+
+But honestly, every hunt, every fight, and every moment was so much fun because I got to play with you.
+
+Playing with you today, Vesta, was one of the highlights of my day.</p>
+      <div class="paw">🐾 🐾 🐾</div>
+    </div>
+    <div class="game-card glass tilt">
+      <h3>🟪 Roblox</h3>
+      <p>Our Roblox adventures were equally chaotic and fun.
+
+Running around.
+Laughing at random things.
+Exploring together.
+
+Making memories I'll remember for a very long time.
+
+Every game somehow becomes better when it's with you.</p>
+      <div class="paw">◆ ◆ ◆</div>
+    </div>
+    <div class="game-card glass tilt" id="zombieCard">
+      <h3>🧟 The Zombie Avatar</h3>
+      <p>Oh, and I can't forget this one.
+
+You made me that zombie avatar for my Roblox account, and the second I saw it, I loved it.
+
+You putting that kind of thought and effort into something just for me means more to me than you know.
+
+It's a little thing, but I'm never changing it now, glitchy green skin and all 🧟‍♀️</p>
+      <div class="paw">🧟 🧟 🧟</div>
+    </div>
+  </div>
+</section>
+
+<!-- SWEET TALKS -->
+<section id="sweet">
+  <div class="sec-card glass tilt">
+    <div class="eyebrow">Best Part Of Today</div>
+    <h2 class="sec-title">My Favorite Part Of The Day 💕</h2>
+    <p class="sec-text">We talked so much today.
+
+And every conversation with you, Vesta, somehow becomes my favorite part of the day.
+
+No matter what we're talking about,
+
+your voice,
+your thoughts,
+your jokes,
+your presence,
+
+make everything feel lighter and happier.</p>
+    <button class="reveal-btn" data-reveal="sweetReveal">🤍 tap for one more thing</button>
+    <p class="reveal-text" id="sweetReveal">And yeah, I replay some of our conversations in my head before I fall asleep. Don't tell anyone.</p>
+  </div>
+</section>
+
+<!-- COOKING -->
+<section id="cooking">
+  <div class="sec-card glass tilt" id="cookCard" style="position:relative; overflow:visible;">
+    <div class="eyebrow">Today's Menu</div>
+    <h2 class="sec-title">MasterChef Of My Heart 🍽️</h2>
+    <p class="sec-text">You made fried dumplings for dinner today and everyone at your house loved them.
+
+And honestly? I wish I could've been there with you, Vesta.
+
+I would've happily stolen half your plate just to taste them.
+
+I'm pretty sure they were amazing because everything you do somehow turns out amazing.
+
+I wish I could've celebrated your result with you and enjoyed those dumplings together.</p>
+    <button class="reveal-btn" data-reveal="cookReveal">🥟 tap for a confession</button>
+    <p class="reveal-text" id="cookReveal">I'm definitely asking you to teach me how to make those next time, no excuses.</p>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section id="reasons">
+  <div class="eyebrow">Just A Few Reasons</div>
+  <h2 class="sec-title">Reasons You're Amazing</h2>
+  <div class="grid">
+    <div class="reason-card" data-flip>
+      <div class="reason-inner">
+        <div class="reason-face front"><span class="icon">❤️</span><h3>The Prettiest Girl</h3><div class="flip-hint">tap to reveal</div></div>
+        <div class="reason-face back"><p>To me, you'll always be the most beautiful girl.</p></div>
+      </div>
+    </div>
+    <div class="reason-card" data-flip>
+      <div class="reason-inner">
+        <div class="reason-face front"><span class="icon">🧠</span><h3>The Smartest Girl</h3><div class="flip-hint">tap to reveal</div></div>
+        <div class="reason-face back"><p>You're way smarter than you give yourself credit for.</p></div>
+      </div>
+    </div>
+    <div class="reason-card" data-flip>
+      <div class="reason-inner">
+        <div class="reason-face front"><span class="icon">🌸</span><h3>Kind Heart</h3><div class="flip-hint">tap to reveal</div></div>
+        <div class="reason-face back"><p>You care deeply about people and that's one of the things I love most about you.</p></div>
+      </div>
+    </div>
+    <div class="reason-card" data-flip>
+      <div class="reason-inner">
+        <div class="reason-face front"><span class="icon">✨</span><h3>Favorite Person</h3><div class="flip-hint">tap to reveal</div></div>
+        <div class="reason-face back"><p>No matter what happens during the day, talking to you makes everything better.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music">
+  <div class="eyebrow">For You, On Repeat</div>
+  <h2 class="sec-title">My Favorite Songs To Think Of You With ✨</h2>
+  <div class="vinyl-wrap">
+    <div class="music-card glass tilt">
+      <div class="vinyl" data-vinyl></div>
+      <h3>Human Nature</h3>
+      <div class="yt-frame-wrap">
+        <iframe data-yt src="" data-src="https://www.youtube.com/embed/ElN_4vUvTPs" title="Human Nature" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="msg">This song somehow feels like late-night conversations, peaceful moments, and you.</p>
+    </div>
+    <div class="music-card glass tilt">
+      <div class="vinyl" data-vinyl></div>
+      <h3>A Secret Favorite 🤫</h3>
+      <div class="yt-frame-wrap">
+        <iframe data-yt src="" data-src="https://www.youtube.com/embed/3nM8q3Wm53g" title="A Secret Favorite" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="msg">One of your favorite songs lately... and honestly, every time I hear it, it reminds me of your chaotic, funny, adorable energy.</p>
+    </div>
+  </div>
+  <p class="music-footer">If songs could store memories, these would be full of ours ❤️</p>
+</section>
+
+<!-- MINI GAME -->
+<section id="game">
+  <div class="eyebrow">One More Game, For Old Times</div>
+  <h2 class="sec-title">Catch My Hearts 💗</h2>
+  <p class="hero-sub" style="margin-bottom:30px; max-width:480px;">You're better at games than me anyway. Let's see how many you can catch in 15 seconds.</p>
+  <div id="gameArea" class="glass tilt">
+    <div id="gameHUD"><span id="gameScore">Score: 0</span><span id="gameTime">Time: 15</span></div>
+    <div id="gameStartOverlay">
+      <p style="font-family:'Cormorant Garamond'; font-style:italic; font-size:1.05rem;">Tap the hearts before they fall ❤️</p>
+      <button class="game-btn" id="startGameBtn">Start Game</button>
+    </div>
+    <div id="gameResultOverlay">
+      <h3 id="gameResultTitle" style="color:var(--gold);"></h3>
+      <p id="gameResultMsg"></p>
+      <button class="game-btn" id="replayGameBtn">Play Again</button>
+    </div>
+  </div>
+</section>
+
+<!-- EASTER EGG -->
+<section id="easter">
+  <div class="eyebrow">Psst...</div>
+  <h2 class="sec-title">A Little Secret</h2>
+  <button id="heartBtn" aria-label="Tap the heart">❤️</button>
+  <p class="hint" id="easterHint">Tap the heart 5 times...</p>
+  <div id="easterReveal" class="glass">
+    <p>You scoring 30/37 wasn't luck.
+
+You're just smarter than you think. ❤️</p>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section id="letter">
+  <div class="sec-card glass tilt">
+    <h2 class="sec-title script" style="font-size:clamp(2rem,5vw,2.8rem);">A Message From Me ❤️</h2>
+    <p class="sec-text">Dear Vesta ❤️
+
+Today reminded me once again how incredible you are.
+
+You achieved something you didn't even believe was possible.
+
+You made people smile with your cooking.
+
+We spent hours playing games together.
+
+We laughed.
+We talked.
+We made memories.
+
+And honestly, that's all I ever want more of.
+
+I know we're not together right now, but I really wish I could've been there today.
+
+I wish I could've celebrated your result with you.
+
+I wish I could've sat beside you and eaten those dumplings.
+
+I wish I could've seen your smile in person.
+
+But even from here, I want you to know something:
+
+I'm unbelievably proud of you.
+You're beautiful.
+You're smart.
+You're talented.
+You're funny.
+
+And you're one of the most special people in my life.
+
+Thank you for making today so wonderful.
+
+I love every adventure.
+Every conversation.
+Every game.
+Every laugh.
+And every moment spent with you.
+
+And I can't wait to make many more memories together.
+
+Forever proud of you, Vesta.
+Forever grateful for our memories.
+Forever excited for the ones we'll make next.
+
+❤️</p>
+    <p class="signoff">— always yours</p>
+  </div>
+</section>
+
+<!-- ENDING -->
+<section id="ending">
+  <div id="endingStage">
+    <div class="ending-line" id="endLine">30/37. Absolutely incredible.</div>
+  </div>
+  <div class="gift-box" id="giftBox"><div class="box"></div><div class="lid"></div></div>
+</section>
+
+<!-- SIGNATURE -->
+<section id="signature">
+  <p class="script">Made with love, for Vesta ❤️</p>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
